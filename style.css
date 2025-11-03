@@ -1,0 +1,109 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient( #fad0c4 );
+}
+
+.card {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  width: 580px;
+ height: fit-content;
+  text-align: center;
+  padding: 20px;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.02);
+}
+
+#animal-image {
+  width: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+#animal-description {
+  font-size: 1.1em;
+  margin-bottom: 20px;
+  color: #444;
+}
+
+.buttons {
+  display: flex;
+  justify-content: space-around;
+}
+
+button {
+  border: none;
+  font-size: 1.8em;
+  background: none;
+  transition: transform 0.2s;
+}
+
+button:hover {
+  transform: scale(1.2);
+}
+
+#like {
+  color: #e63946;
+}
+
+#dislike {
+  color: #555;
+}
+h1 {
+  color: white;
+  margin-bottom: 20px;
+
+}
+
+.favorites-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.favorites-container .card {
+  width: fit-content;
+  height: fit-content;
+}
+
+.actions {
+  text-align: center;
+  margin-top: 20px;
+}
+
+button, .back-link, .favorites-link {
+  background: #e63946;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover, .back-link:hover, .favorites-link:hover {
+  background: #b71c1c;
+}
+
+.favorites-link {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+}
+
